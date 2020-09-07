@@ -1,7 +1,7 @@
 ## Welcome to the *Dots And Boxes* university routine project wiki!
 
 ###### Unfortunately, it will all be on Russian for now :/
-###### You can read most of the info about it here: [Game's wikipedia page](https://en.wikipedia.org/wiki/Dots_and_Boxes "Dots And Boxes - Game. Wikipedia page.")
+###### You can read most of the info about how it's played here: [Game's wikipedia page](https://en.wikipedia.org/wiki/Dots_and_Boxes "Dots And Boxes - Game. Wikipedia page.")
 ***
 
 ## Добро пожаловать на wiki-страницу проекта игры "Точки и квадраты"! 
